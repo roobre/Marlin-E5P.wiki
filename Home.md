@@ -5,9 +5,10 @@ This project contains a Marlin 2.0.x source and configuration for Creality's End
 This source tree features:
 
 * A newer version of Marlin than Ender-5 pro stock firmware (2.0.x vs 1.1.9)
+* Software PWM control for the layer fan, which removes the loud, high frequency beep of the fan
 * `S_CURVE_ACCELERATION`, for reduced vibrations
-* eeprom settings in the main menu, including PID constants
 * SpreadCycle stepping for the extruder, for linear advance and extra torque
+* eeprom settings in the main menu, including PID constants
 * Fast homing
 
 # Installation
