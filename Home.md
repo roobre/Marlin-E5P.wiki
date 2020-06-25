@@ -11,6 +11,10 @@ This source tree features:
 * eeprom settings in the main menu, including PID constants
 * Fast homing
 
+## Why fork Marlin instead of just providing `Configuration{,_adv}.h`?
+
+The main reasons for using a fork of the whole Marlin source tree are that it allows to see at glance with which Marlin version the config is compatible, and to [diff](https://github.com/roobre/Marlin-E5P/compare/2.0.x...roobre:2.0.x-e5p) at a glance the tweaks from the default marlin settings.
+
 # Installation
 
 Platformio is required to build this tree. The compiler included with the Arduino IDE will not manage to generate a binary small enough to fit in the Creality board (sanguino-based).
