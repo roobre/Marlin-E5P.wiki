@@ -1,5 +1,3 @@
-# Other tweaks to Ender 5 Pro
-
 ## Decoupling layer fan an electronics fan
 
 For some reason (likely to cut corners), the layer fan and the electronics fan in the [Creality 1.1.5 mainboard](https://github.com/Creality3DPrinting/CR10-Melzi-1.1.2/raw/master/Circuit%20diagram/Motherboard/CR-10%20Motherboard.PCB) are wired together, sharing a mosfet.
